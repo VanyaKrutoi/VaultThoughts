@@ -1,6 +1,4 @@
-![Graph of linked thoughts: topics, notes and the threads between them](assets/graph.png)
-
-# ObsidianThoughts
+![ObsidianThoughts](assets/header.png)
 
 [Русский](README.ru.md)
 
@@ -33,13 +31,15 @@ A boss like a huge wave, it chases you so you can't brake.
 
 ## Links and the graph
 
+![Graph of linked thoughts: topics, notes and the threads between them](assets/graph.png)
+
 Every thought links to its topic. Before saving, Claude also searches your earlier thoughts and links the ones that are really about the same thing, even when they sit in another topic.
 
 When three thoughts turn out to be about one project or plan, it makes a thread page for it. That page is the node where the topics meet in the graph.
 
 Already have a pile of notes? Say "connect my thoughts" and it will go through them.
 
-The picture at the top is a sample: topics are white, threads are yellow. In your own graph view, put `path:ObsidianThoughts` in the filter to see only these notes, and add a group `tag:#thread` to colour the threads.
+The picture is a sample: topics are white, threads are yellow. In your own graph view, put `path:ObsidianThoughts` in the filter to see only these notes, and add a group `tag:#thread` to colour the threads.
 
 ## Install
 
