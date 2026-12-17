@@ -1,4 +1,4 @@
-![VaultThoughts](assets/header.ru.png)
+# VaultThoughts
 
 [English](README.md)
 
@@ -31,25 +31,17 @@ tags:
 
 ## Связи и граф
 
-![Граф связанных мыслей: темы, заметки и нити между ними](assets/graph.ru.png)
-
 Каждая мысль ссылается на свою тему. Перед сохранением Claude ещё ищет среди старых мыслей и связывает те, которые правда об одном и том же, даже если они лежат в разных темах.
 
 Если про один проект или план набралось три мысли, он заводит для него общую страницу, нить. На графе это узел, в котором сходятся темы.
 
 Заметок уже накопилось? Скажи «подбей темы», и он пройдётся по старым.
 
-Картинка для примера: белые узлы это темы, жёлтые это нити. У себя впиши в фильтр графа `path:VaultThoughts`, чтобы видеть только эти заметки, и добавь группу `tag:#thread`, чтобы покрасить нити.
+Впиши в фильтр графа `path:VaultThoughts`, чтобы видеть только эти заметки, и добавь группу `tag:#thread`, чтобы покрасить нити.
 
 ## Установка
 
-Скачай [vault-thoughts.zip](https://github.com/VanyaKrutoi/VaultThoughts/releases/latest/download/vault-thoughts.zip) и загрузи в Claude: Plugins, потом Add. Для Claude Code:
-
-```
-/plugin install vault-thoughts --marketplace VanyaKrutoi/VaultThoughts
-```
-
-Подключи в Claude Google Диск и скажи «настрой VaultThoughts», дальше он проведёт по шагам.
+Добавь плагин, подключи в Claude Google Диск и скажи «настрой VaultThoughts», дальше он проведёт по шагам.
 
 Нужны Windows или macOS, аккаунт Google и Google Диск для компьютера. Плагины в Obsidian ставить не надо.
 
