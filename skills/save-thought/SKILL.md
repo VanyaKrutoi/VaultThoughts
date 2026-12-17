@@ -22,7 +22,7 @@ Write notes, topics and replies in the user's language.
 2. If the connector or the folder is missing but a computer folder that holds an Obsidian vault (it has a `.obsidian` folder) is connected to this session, write into `ObsidianThoughts` inside that vault, with the same layout.
 3. If neither is available, say the thought is not saved yet, repeat its text in the reply so it is not lost, and offer the `setup` skill. Do not create a separate `ObsidianThoughts` folder in Drive: nothing would carry it to Obsidian.
 
-If several folders match, use the one that already holds topic folders. If that does not settle it, ask once.
+Drive search also returns similar names, so compare the name exactly. If several folders match, prefer the one marked `syncFolder` in `folderProperties`, then the one that already holds topic folders. If that does not settle it, ask once.
 
 ## Layout
 
@@ -33,7 +33,7 @@ ObsidianThoughts/
     2026-12-18 Boss wave at the end.md   one thought
 ```
 
-**Topics.** List the subfolders first; they are the existing topics. Reuse the one that fits. Create a new topic only when none fits: one or two broad words ("music", not "idea for track 3"). Unclear: use a topic that means "misc" in the user's language. Do not ask which topic to use. Check that a folder is absent before creating it, because Drive allows two folders with one name.
+**Topics.** List the subfolders first (`parentId = '<folder id>' and mimeType = 'application/vnd.google-apps.folder'`, `pageSize` 100); they are the existing topics. While the answer holds a `nextPageToken`, keep reading: a partial list leads to duplicate topics. Reuse the one that fits. Create a new topic only when none fits: one or two broad words ("music", not "idea for track 3"). Unclear: use a topic that means "misc" in the user's language. Do not ask which topic to use. Check that a folder is absent before creating it, because Drive allows two folders with one name.
 
 **Thought.** One file per thought; several thoughts in one message become several files.
 

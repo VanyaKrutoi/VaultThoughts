@@ -1,9 +1,16 @@
 {
   "name": "obsidian-thoughts",
   "displayName": "ObsidianThoughts",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Tell Claude a thought in any chat or in Claude Duet and it lands in your Obsidian vault as a note, sorted by topic.",
-  "author": { "name": "VanyaKrutoi" },
+  "author": {
+    "name": "VanyaKrutoi"
+  },
   "license": "MIT",
-  "keywords": ["obsidian", "notes", "ideas", "capture"]
+  "keywords": [
+    "obsidian",
+    "notes",
+    "ideas",
+    "capture"
+  ]
 }
