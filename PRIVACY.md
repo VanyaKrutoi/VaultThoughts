@@ -2,9 +2,9 @@
 
 [По-русски](#по-русски)
 
-ObsidianThoughts is a set of instructions for Claude. It has no server, no code that runs and no analytics. The author does not receive, see or store anything you write.
+VaultThoughts is a set of instructions for Claude. It has no server, no code that runs and no analytics. The author does not receive, see or store anything you write.
 
-**What it reads.** Notes in the `ObsidianThoughts` folder, so that it can link a new thought to older ones and answer questions about them. To find that folder it searches your Google Drive by folder name.
+**What it reads.** Notes in the `VaultThoughts` folder, so that it can link a new thought to older ones and answer questions about them. To find that folder it searches your Google Drive by folder name.
 
 **What it stores.** The thoughts you ask Claude to save, as Markdown files in that folder. They can contain personal data if you write it. The instructions tell Claude not to save passwords, codes, card numbers or ID numbers.
 
@@ -20,9 +20,9 @@ Last updated: 18 December 2026.
 
 ## По-русски
 
-ObsidianThoughts это набор инструкций для Claude. В нём нет сервера, исполняемого кода и аналитики. Автор не получает, не видит и не хранит то, что ты пишешь.
+VaultThoughts это набор инструкций для Claude. В нём нет сервера, исполняемого кода и аналитики. Автор не получает, не видит и не хранит то, что ты пишешь.
 
-**Что читает.** Заметки в папке `ObsidianThoughts`, чтобы связать новую мысль со старыми и отвечать на вопросы по ним. Саму папку ищет в твоём Google Диске по названию.
+**Что читает.** Заметки в папке `VaultThoughts`, чтобы связать новую мысль со старыми и отвечать на вопросы по ним. Саму папку ищет в твоём Google Диске по названию.
 
 **Что сохраняет.** Мысли, которые ты просишь записать, файлами Markdown в этой папке. Если ты напишешь в них личные данные, они там будут. Пароли, коды, номера карт и документов инструкции сохранять запрещают.
 

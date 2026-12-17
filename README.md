@@ -1,4 +1,4 @@
-![ObsidianThoughts](assets/header.png)
+![VaultThoughts](assets/header.png)
 
 [Русский](README.ru.md)
 
@@ -12,7 +12,7 @@ You write:
 idea: a boss like a huge wave, it chases you so you can't brake. important
 ```
 
-and get `ObsidianThoughts/games/Boss like a huge wave.md`:
+and get `VaultThoughts/games/Boss like a huge wave.md`:
 
 ```
 ---
@@ -39,23 +39,23 @@ When three thoughts turn out to be about one project or plan, it makes a thread 
 
 Already have a pile of notes? Say "connect my thoughts" and it will go through them.
 
-The picture is a sample: topics are white, threads are yellow. In your own graph view, put `path:ObsidianThoughts` in the filter to see only these notes, and add a group `tag:#thread` to colour the threads.
+The picture is a sample: topics are white, threads are yellow. In your own graph view, put `path:VaultThoughts` in the filter to see only these notes, and add a group `tag:#thread` to colour the threads.
 
 ## Install
 
-Download [obsidian-thoughts.zip](https://github.com/VanyaKrutoi/obsidian-thoughts/releases/latest/download/obsidian-thoughts.zip) and upload it in Claude: Plugins, then Add. In Claude Code:
+Download [vault-thoughts.zip](https://github.com/VanyaKrutoi/obsidian-thoughts/releases/latest/download/vault-thoughts.zip) and upload it in Claude: Plugins, then Add. In Claude Code:
 
 ```
-/plugin install obsidian-thoughts --marketplace VanyaKrutoi/obsidian-thoughts
+/plugin install vault-thoughts --marketplace VanyaKrutoi/obsidian-thoughts
 ```
 
-Connect Google Drive in Claude, then say "set up ObsidianThoughts". It will walk you through the rest.
+Connect Google Drive in Claude, then say "set up VaultThoughts". It will walk you through the rest.
 
 You need Windows or macOS, a Google account and Google Drive for desktop. No Obsidian plugins.
 
 ## How it gets there
 
-Claude can't reach files on your computer from the cloud, so it goes through Google Drive. Claude creates the file in a Drive folder called `ObsidianThoughts`, and Drive for desktop syncs that folder with the same one inside your vault. If the computer is off, the file waits in Drive.
+Claude can't reach files on your computer from the cloud, so it goes through Google Drive. Claude creates the file in a Drive folder called `VaultThoughts`, and Drive for desktop syncs that folder with the same one inside your vault. If the computer is off, the file waits in Drive.
 
 On a phone you'll see the notes once your usual vault sync picks them up.
 
@@ -63,9 +63,11 @@ On a phone you'll see the notes once your usual vault sync picks them up.
 
 The plugin is three text files with instructions for Claude. There is no code and no server, and nothing is sent to me.
 
-It reads the `ObsidianThoughts` folder and creates files there, through your own Google Drive connection. If you give Claude access to the vault folder itself, it can write there directly. The instructions tell it not to edit or delete existing notes and not to save passwords, codes, card numbers or ID numbers.
+It reads the `VaultThoughts` folder and creates files there, through your own Google Drive connection. If you give Claude access to the vault folder itself, it can write there directly. The instructions tell it not to edit or delete existing notes and not to save passwords, codes, card numbers or ID numbers.
 
 Topic pages use Bases, so they need Obsidian 1.9 or newer. The notes themselves open in anything.
+
+Versions before 1.2 were called ObsidianThoughts. If you have a folder with that name, it keeps working.
 
 It's an early version. If something doesn't work, [open an issue](https://github.com/VanyaKrutoi/obsidian-thoughts/issues).
 

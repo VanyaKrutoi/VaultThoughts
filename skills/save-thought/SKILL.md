@@ -5,7 +5,7 @@ description: "Saves the user's thought, idea, voice note or link as a note in th
 
 # Save a thought to Obsidian
 
-The user throws in thoughts with no format. Turn each one into a small note in the folder `ObsidianThoughts` during the same reply. That folder sits inside their vault and Google Drive syncs it, so a file created in Drive appears in Obsidian by itself.
+The user throws in thoughts with no format. Turn each one into a small note in the folder `VaultThoughts` during the same reply. That folder sits inside their vault and Google Drive syncs it, so a file created in Drive appears in Obsidian by itself.
 
 Write notes, topics and replies in the user's language.
 
@@ -18,16 +18,16 @@ Write notes, topics and replies in the user's language.
 
 ## Where to write
 
-1. With the Google Drive connector, find the folder: `title = 'ObsidianThoughts' and mimeType = 'application/vnd.google-apps.folder' and owner = 'me'`.
-2. If the connector or the folder is missing but a computer folder that holds an Obsidian vault (it has a `.obsidian` folder) is connected to this session, write into `ObsidianThoughts` inside that vault, with the same layout.
-3. If neither is available, say the thought is not saved yet, repeat its text in the reply so it is not lost, and offer the `setup` skill. Do not create a separate `ObsidianThoughts` folder in Drive: nothing would carry it to Obsidian.
+1. With the Google Drive connector, find the folder: `(title = 'VaultThoughts' or title = 'ObsidianThoughts') and mimeType = 'application/vnd.google-apps.folder' and owner = 'me'`.
+2. If the connector or the folder is missing but a computer folder that holds an Obsidian vault (it has a `.obsidian` folder) is connected to this session, write into `VaultThoughts` inside that vault, with the same layout.
+3. If neither is available, say the thought is not saved yet, repeat its text in the reply so it is not lost, and offer the `setup` skill. Do not create a separate `VaultThoughts` folder in Drive: nothing would carry it to Obsidian.
 
-Drive search also returns similar names, so compare the name exactly. If several folders match, prefer the one marked `syncFolder` in `folderProperties`, then the one that already holds topic folders. If that does not settle it, ask once.
+Drive search also returns similar names, so compare the name exactly. `ObsidianThoughts` is the folder name from before version 1.2; if the user has it, use it as it is and read `VaultThoughts` below as that folder. If several folders match, prefer the one marked `syncFolder` in `folderProperties`, then the one that already holds topic folders. If that does not settle it, ask once.
 
 ## Layout
 
 ```
-ObsidianThoughts/
+VaultThoughts/
   games/
     games.md                          topic page
     Boss wave at the end.md           one thought
@@ -83,12 +83,12 @@ views:
 
 Links are what makes the Obsidian graph useful, so look for them every time, before creating the note.
 
-1. Pick two to four distinctive words from the thought: names, project, object, book. Skip common words. Search once: `'<ObsidianThoughts id>' in ancestors and (fullText contains 'word' or fullText contains 'other')`. Add another form of a word where the language inflects. Do not read the whole folder.
+1. Pick two to four distinctive words from the thought: names, project, object, book. Skip common words. Search once: `'<VaultThoughts id>' in ancestors and (fullText contains 'word' or fullText contains 'other')`. Add another form of a word where the language inflects. Do not read the whole folder.
 2. Read up to five promising results and link zero to three of them in `related`. Link only a real connection: the same project, person, book or plan, a continuation, a cause, an answer to an earlier question. Sharing a topic is not a connection, the topic link already shows that.
 3. If the thought truly belongs to a second topic, add that topic page to `related` too. This is what joins two clusters in the graph.
 4. Write a link as the exact file name without `.md`. Never link to a note that does not exist.
 
-**Threads.** A thread page gathers thoughts about one specific thing: a project, a trip, a book list. Thread pages are the `.md` files directly inside `ObsidianThoughts`.
+**Threads.** A thread page gathers thoughts about one specific thing: a project, a trip, a book list. Thread pages are the `.md` files directly inside `VaultThoughts`.
 
 - If a thread fits the thought, link it in `related`.
 - If none fits and the new thought plus the ones you found make three or more about one specific thing, create a thread page and link it. Name it after the thing in the user's words. The name must differ from every topic and note.
