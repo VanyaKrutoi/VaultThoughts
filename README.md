@@ -12,7 +12,7 @@ You write:
 idea: a boss like a huge wave, it chases you so you can't brake. important
 ```
 
-and get `ObsidianThoughts/games/2026-12-18 Boss like a huge wave.md`:
+and get `ObsidianThoughts/games/Boss like a huge wave.md`:
 
 ```
 ---

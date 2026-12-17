@@ -30,14 +30,14 @@ Drive search also returns similar names, so compare the name exactly. If several
 ObsidianThoughts/
   games/
     games.md                          topic page
-    2026-12-18 Boss wave at the end.md   one thought
+    Boss wave at the end.md           one thought
 ```
 
 **Topics.** List the subfolders first (`parentId = '<folder id>' and mimeType = 'application/vnd.google-apps.folder'`, `pageSize` 100); they are the existing topics. While the answer holds a `nextPageToken`, keep reading: a partial list leads to duplicate topics. Reuse the one that fits. Create a new topic only when none fits: one or two broad words ("music", not "idea for track 3"). Unclear: use a topic that means "misc" in the user's language. Do not ask which topic to use. Check that a folder is absent before creating it, because Drive allows two folders with one name.
 
 **Thought.** One file per thought; several thoughts in one message become several files.
 
-- File name: `YYYY-MM-DD Short title.md`. Make up the title from the user's words, up to 60 characters. Leave out `\ / : * ? " < > | # ^ [ ]`. If the name is taken, add the time: `2026-12-18 1430 Title.md`.
+- File name: `Short title.md`, with no date in it: the date lives in the `date` property, and topic pages sort by it. Make up the title from the user's words, up to 60 characters, specific enough to recognise in a list months later. Leave out `\ / : * ? " < > | # ^ [ ]`. If a note with that name exists or it matches a topic name, make the title more specific.
 - Content:
 
 ```
@@ -51,7 +51,7 @@ tags:
 The user's text.
 ```
 
-- Use the date in the user's time zone.
+- `date` is the day the user said it, in their own time zone. Find out their local date first; the system clock is often in UTC, which is still yesterday after midnight in much of the world.
 - `important: true` when they say it matters, or when they come back to an idea they already saved.
 - If their words clearly name another existing topic, link it in the text as `[[topic]]`.
 
