@@ -43,10 +43,10 @@ tags:
 
 ## Установка
 
-Скачай [vault-thoughts.zip](https://github.com/VanyaKrutoi/obsidian-thoughts/releases/latest/download/vault-thoughts.zip) и загрузи в Claude: Plugins, потом Add. Для Claude Code:
+Скачай [vault-thoughts.zip](https://github.com/VanyaKrutoi/VaultThoughts/releases/latest/download/vault-thoughts.zip) и загрузи в Claude: Plugins, потом Add. Для Claude Code:
 
 ```
-/plugin install vault-thoughts --marketplace VanyaKrutoi/obsidian-thoughts
+/plugin install vault-thoughts --marketplace VanyaKrutoi/VaultThoughts
 ```
 
 Подключи в Claude Google Диск и скажи «настрой VaultThoughts», дальше он проведёт по шагам.
@@ -69,7 +69,7 @@ tags:
 
 До версии 1.2 плагин назывался ObsidianThoughts. Если у тебя осталась папка с этим именем, она работает как раньше.
 
-Версия ранняя. Если что-то не работает, [напиши в issues](https://github.com/VanyaKrutoi/obsidian-thoughts/issues).
+Версия ранняя. Если что-то не работает, [напиши в issues](https://github.com/VanyaKrutoi/VaultThoughts/issues).
 
 [Приватность](PRIVACY.md)
 

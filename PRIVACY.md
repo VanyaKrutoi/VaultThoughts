@@ -14,7 +14,7 @@ VaultThoughts is a set of instructions for Claude. It has no server, no code tha
 
 Your conversation with Claude is covered by Anthropic's privacy policy, and files in Drive by Google's.
 
-Questions: [open an issue](https://github.com/VanyaKrutoi/obsidian-thoughts/issues). Issues are public, so leave private notes out of them.
+Questions: [open an issue](https://github.com/VanyaKrutoi/VaultThoughts/issues). Issues are public, so leave private notes out of them.
 
 Last updated: 18 December 2026.
 
@@ -32,4 +32,4 @@ VaultThoughts это набор инструкций для Claude. В нём н
 
 Переписка с Claude подчиняется политике Anthropic, файлы на Диске подчиняются политике Google.
 
-Вопросы: [issues на GitHub](https://github.com/VanyaKrutoi/obsidian-thoughts/issues). Их видят все, личное туда не пиши.
+Вопросы: [issues на GitHub](https://github.com/VanyaKrutoi/VaultThoughts/issues). Их видят все, личное туда не пиши.

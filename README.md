@@ -43,10 +43,10 @@ The picture is a sample: topics are white, threads are yellow. In your own graph
 
 ## Install
 
-Download [vault-thoughts.zip](https://github.com/VanyaKrutoi/obsidian-thoughts/releases/latest/download/vault-thoughts.zip) and upload it in Claude: Plugins, then Add. In Claude Code:
+Download [vault-thoughts.zip](https://github.com/VanyaKrutoi/VaultThoughts/releases/latest/download/vault-thoughts.zip) and upload it in Claude: Plugins, then Add. In Claude Code:
 
 ```
-/plugin install vault-thoughts --marketplace VanyaKrutoi/obsidian-thoughts
+/plugin install vault-thoughts --marketplace VanyaKrutoi/VaultThoughts
 ```
 
 Connect Google Drive in Claude, then say "set up VaultThoughts". It will walk you through the rest.
@@ -69,7 +69,7 @@ Topic pages use Bases, so they need Obsidian 1.9 or newer. The notes themselves 
 
 Versions before 1.2 were called ObsidianThoughts. If you have a folder with that name, it keeps working.
 
-It's an early version. If something doesn't work, [open an issue](https://github.com/VanyaKrutoi/obsidian-thoughts/issues).
+It's an early version. If something doesn't work, [open an issue](https://github.com/VanyaKrutoi/VaultThoughts/issues).
 
 [Privacy](PRIVACY.md)
 
