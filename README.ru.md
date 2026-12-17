@@ -69,4 +69,6 @@ tags:
 
 Версия ранняя. Если что-то не работает, [напиши в issues](https://github.com/VanyaKrutoi/obsidian-thoughts/issues).
 
+[Приватность](PRIVACY.md)
+
 MIT. К Obsidian, Google и Anthropic отношения не имеет.

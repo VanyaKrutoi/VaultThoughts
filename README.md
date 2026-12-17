@@ -69,4 +69,6 @@ Topic pages use Bases, so they need Obsidian 1.9 or newer. The notes themselves 
 
 It's an early version. If something doesn't work, [open an issue](https://github.com/VanyaKrutoi/obsidian-thoughts/issues).
 
+[Privacy](PRIVACY.md)
+
 MIT. Not affiliated with Obsidian, Google or Anthropic.
