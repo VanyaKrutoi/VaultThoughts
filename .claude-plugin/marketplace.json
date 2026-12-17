@@ -1,0 +1,14 @@
+{
+  "name": "obsidian-thoughts",
+  "description": "ObsidianThoughts: say a thought to Claude, find it in Obsidian.",
+  "owner": {
+    "name": "VanyaKrutoi"
+  },
+  "plugins": [
+    {
+      "name": "obsidian-thoughts",
+      "source": "./",
+      "description": "Tell Claude a thought in any chat or in Claude Duet and it lands in your Obsidian vault as a note, sorted by topic."
+    }
+  ]
+}
