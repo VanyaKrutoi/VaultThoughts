@@ -39,7 +39,7 @@ Already have a pile of notes? Say "connect my thoughts" and it will go through t
 
 In graph view, put `path:VaultThoughts` in the filter to see only these notes, and add a group `tag:#thread` to colour the threads.
 
-## Install
+## Getting started
 
 Add the plugin, connect Google Drive in Claude, then say "set up VaultThoughts". It will walk you through the rest.
 

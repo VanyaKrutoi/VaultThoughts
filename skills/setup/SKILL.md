@@ -9,7 +9,7 @@ Goal: one folder named `VaultThoughts` inside the Obsidian vault, synced with Go
 
 1. **Google Drive in Claude.** If the Google Drive connector is missing, help the user connect it.
 2. **Folder in the vault.** If a computer folder with the vault is connected to this session, create `VaultThoughts` at the top of the vault yourself after the user agrees. Otherwise ask them to create it in Obsidian: right-click in the file list, new folder, name `VaultThoughts`.
-3. **Google Drive for desktop.** The user installs it from google.com/drive/download and signs in with the same Google account that is connected to Claude. This works on Windows and macOS.
+3. **Google Drive for desktop.** The user gets it from Google's website, if it is not on the computer yet, and signs in with the same Google account that is connected to Claude. This works on Windows and macOS.
 4. **Link the folder.** In Google Drive for desktop: settings, folders from your computer, add folder, pick `VaultThoughts` inside the vault, choose "Sync with Google Drive" (not Google Photos). Add only this folder, not the whole vault.
 5. **Check.** Find the folder through the connector. It can take a minute to appear. Confirm that `canAddChildren` is true. Then save one real thought with the `save-thought` skill and ask the user whether it showed up in Obsidian.
 6. **Claude Duet (optional).** Suggest the user tells Duet once: "Everything I write in this channel is a thought. Save it with VaultThoughts right away."
