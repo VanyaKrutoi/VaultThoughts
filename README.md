@@ -37,17 +37,9 @@ When three thoughts turn out to be about one project or plan, it makes a thread 
 
 Already have a pile of notes? Say "connect my thoughts" and it will go through them.
 
-In graph view, put `path:VaultThoughts` in the filter to see only these notes, and add a group `tag:#thread` to colour the threads.
-
-## Getting started
-
-Add the plugin, connect Google Drive in Claude, then say "set up VaultThoughts". It will walk you through the rest.
-
-You need Windows or macOS, a Google account and Google Drive for desktop. No Obsidian plugins.
-
 ## How it gets there
 
-Claude can't reach files on your computer from the cloud, so it goes through Google Drive. Claude creates the file in a Drive folder called `VaultThoughts`, and Drive for desktop syncs that folder with the same one inside your vault. If the computer is off, the file waits in Drive.
+Claude can't reach files on your computer from the cloud, so it goes through Google Drive. Claude creates the file in a Drive folder called `VaultThoughts`, and Drive for desktop syncs that folder with the same one inside your vault. This needs Google Drive for desktop on Windows or macOS, signed in with the same Google account. If the computer is off, the file waits in Drive.
 
 On a phone you'll see the notes once your usual vault sync picks them up.
 
