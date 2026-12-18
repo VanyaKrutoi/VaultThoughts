@@ -10,7 +10,7 @@ VaultThoughts is a set of instructions for Claude. It has no server, no code tha
 
 **Where the data goes.** To your own Google Drive, through the Google Drive connector you set up in Claude, and from there to your computer through Google Drive for desktop. If you give Claude access to your vault folder, it can write there directly. Nothing goes to any other service because of this plugin.
 
-**How long it is kept.** Until you delete the files. Uninstalling the plugin does not delete your notes. Disconnecting Google Drive in Claude stops the access.
+**How long it is kept.** Until you delete the files. Removing the plugin does not delete your notes. Disconnecting Google Drive in Claude stops the access.
 
 Your conversation with Claude is covered by Anthropic's privacy policy, and files in Drive by Google's.
 
