@@ -1,7 +1,7 @@
 {
   "name": "vault-thoughts",
   "displayName": "VaultThoughts",
-  "version": "1.2.2",
+  "version": "1.2.3",
   "description": "Tell Claude a thought in any chat or in Claude Duet. It lands in your Obsidian vault as a note, sorted by topic and linked to related thoughts.",
   "author": {
     "name": "VanyaKrutoi"

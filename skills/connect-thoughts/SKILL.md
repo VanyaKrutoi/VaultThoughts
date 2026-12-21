@@ -7,7 +7,7 @@ description: "Goes through the thoughts already saved in VaultThoughts and conne
 
 Find what the user keeps returning to and make it visible in the graph. Write in the user's language. Layout, thread page format and file rules are in the `save-thought` skill of this plugin; read it first.
 
-1. Find the `VaultThoughts` folder (`ObsidianThoughts` in setups made before version 1.2) and list every note in it: `'<folder id>' in ancestors and mimeType != 'application/vnd.google-apps.folder'`, with `pageSize` 100, until no `nextPageToken` is left. Read the thoughts. With more than about 150, take the newest 150 and say so.
+1. Find the `VaultThoughts` folder (`ObsidianThoughts` in setups made before version 1.2) and list every note in it: `'<folder id>' in ancestors and mimeType != 'application/vnd.google-apps.folder'`, with `pageSize` 100, until the answer says there are no more pages. Read the thoughts. With more than about 150, take the newest 150 and say so.
 2. Look for threads: one specific project, plan, person, book or question that runs through several thoughts. Three thoughts make a thread. Two are enough when they sit in different topics and one clearly builds on the other, because that joins two clusters.
 3. Skip what a topic page already covers. "Everything about games" is a topic, not a thread. Do not force links: a few true threads beat many vague ones.
 4. Create a page for each new thread. If a thread page already exists and older thoughts are missing from it, tell the user which ones. Do not create a second page.

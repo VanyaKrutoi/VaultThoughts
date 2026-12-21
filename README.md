@@ -8,24 +8,9 @@ I made it for myself: I wanted Duet to save my thoughts and move them to Obsidia
 
 You write:
 
-```
-idea: a boss like a huge wave, it chases you so you can't brake. important
-```
+> idea: a boss like a huge wave, it chases you so you can't brake. important
 
-and get `VaultThoughts/games/Boss like a huge wave.md`:
-
-```
----
-date: 2026-12-18
-topic: "[[games]]"
-related:
-  - "[[Wave game]]"
-important: true
-tags:
-  - thought
----
-A boss like a huge wave, it chases you so you can't brake.
-```
+and a note called "Boss like a huge wave" appears in the games topic, marked as important, with the date and a link to your other thoughts about the wave game.
 
 "Save this: ..." works too. "What did I write about books?" searches the notes you already have.
 
@@ -39,7 +24,7 @@ Already have a pile of notes? Say "connect my thoughts" and it will go through t
 
 ## How it gets there
 
-Claude can't reach files on your computer from the cloud, so it goes through Google Drive. Claude creates the file in a Drive folder called `VaultThoughts`, and Drive for desktop syncs that folder with the same one inside your vault. This needs Google Drive for desktop on Windows or macOS, signed in with the same Google account. If the computer is off, the file waits in Drive.
+Claude can't reach files on your computer from the cloud, so it goes through Google Drive. Claude creates the file in a Drive folder called `VaultThoughts`, and Drive for desktop syncs that folder with the same one inside your vault. If the computer is off, the file waits in Drive.
 
 On a phone you'll see the notes once your usual vault sync picks them up.
 
@@ -49,7 +34,7 @@ The plugin is three text files with instructions for Claude. There is no code an
 
 It reads the `VaultThoughts` folder and creates files there, through your own Google Drive connection. If you give Claude access to the vault folder itself, it can write there directly. The instructions tell it not to edit or delete existing notes and not to save passwords, codes, card numbers or ID numbers.
 
-Topic pages use Bases, so they need Obsidian 1.9 or newer. The notes themselves open in anything.
+Topic pages are made with Obsidian Bases. The notes themselves are plain Markdown.
 
 Versions before 1.2 were called ObsidianThoughts. If you have a folder with that name, it keeps working.
 
