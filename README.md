@@ -22,17 +22,11 @@ When three thoughts turn out to be about one project or plan, it makes a thread 
 
 Already have a pile of notes? Say "connect my thoughts" and it will go through them.
 
-## How it gets there
-
-Claude can't reach files on your computer from the cloud, so it goes through Google Drive. Claude creates the file in a Drive folder called `VaultThoughts`, and Drive for desktop syncs that folder with the same one inside your vault. If the computer is off, the file waits in Drive.
-
-On a phone you'll see the notes once your usual vault sync picks them up.
-
 ## What it touches
 
 The plugin is three text files with instructions for Claude. There is no code and no server, and nothing is sent to me.
 
-It reads the `VaultThoughts` folder and creates files there, through your own Google Drive connection. If you give Claude access to the vault folder itself, it can write there directly. The instructions tell it not to edit or delete existing notes and not to save passwords, codes, card numbers or ID numbers.
+It reads the `VaultThoughts` folder and creates files there, through your own Google Drive connection. The instructions tell it not to edit or delete existing notes and not to save passwords, codes, card numbers or ID numbers.
 
 Topic pages are made with Obsidian Bases. The notes themselves are plain Markdown.
 
