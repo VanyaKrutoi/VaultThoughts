@@ -2,7 +2,7 @@
 
 [К описанию](../README.ru.md) · [English](first-steps.md)
 
-Скачай [vault-thoughts.zip](https://github.com/VanyaKrutoi/VaultThoughts/releases/latest/download/vault-thoughts.zip) и загрузи в Claude: Plugins, потом Add. Для Claude Code:
+Скачай [vault-thoughts.zip](https://github.com/VanyaKrutoi/VaultThoughts/raw/main/dist/vault-thoughts.zip) и загрузи в Claude: Plugins, потом Add. Для Claude Code:
 
 ```
 /plugin install vault-thoughts --marketplace VanyaKrutoi/VaultThoughts
