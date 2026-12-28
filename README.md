@@ -2,7 +2,7 @@
 
 [Русский](README.ru.md)
 
-A Claude plugin that saves your thoughts to Obsidian. Type or dictate one to Claude, in a chat or in Claude Duet, and it ends up in your vault as a Markdown file, in the folder for its topic and linked to the thoughts it belongs with.
+VaultThoughts saves your thoughts to Obsidian. Type or dictate one to Claude, in a chat or in Claude Duet, and it ends up in your vault as a Markdown file, in the folder for its topic and linked to the thoughts it belongs with.
 
 I made it for myself: I wanted Duet to save my thoughts and move them to Obsidian on its own.
 
