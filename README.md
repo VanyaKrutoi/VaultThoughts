@@ -2,38 +2,6 @@
 
 [Русский](README.ru.md)
 
-A Claude plugin that saves your thoughts to Obsidian. Type or dictate one to Claude, in a chat or in Claude Duet, and it ends up in your vault as a Markdown file, in the folder for its topic and linked to the thoughts it belongs with.
-
-I made it for myself: I wanted Duet to save my thoughts and move them to Obsidian on its own.
-
-You write:
-
-> idea: a boss like a huge wave, it chases you so you can't brake. important
-
-and a note called "Boss like a huge wave" appears in the games topic, marked as important, with the date and a link to your other thoughts about the wave game.
-
-"Save this: ..." works too. "What did I write about books?" searches the notes you already have.
-
-## Links and the graph
-
-Every thought links to its topic. Before saving, Claude also searches your earlier thoughts and links the ones that are really about the same thing, even when they sit in another topic.
-
-When three thoughts turn out to be about one project or plan, it makes a thread page for it. That page is the node where the topics meet in the graph.
-
-Already have a pile of notes? Say "connect my thoughts" and it will go through them.
-
-## What it touches
-
-The plugin is three text files with instructions for Claude. There is no code and no server, and nothing is sent to me.
-
-It reads the `VaultThoughts` folder and creates files there, through your own Google Drive connection. The instructions tell it not to edit or delete existing notes and not to save passwords, codes, card numbers or ID numbers.
-
-Topic pages are made with Obsidian Bases. The notes themselves are plain Markdown.
-
-Versions before 1.2 were called ObsidianThoughts. If you have a folder with that name, it keeps working.
-
-It's an early version. If something doesn't work, [open an issue](https://github.com/VanyaKrutoi/VaultThoughts/issues).
+A Claude plugin that saves the thoughts you tell Claude as linked notes in your Obsidian vault, sorted by topic.
 
 [Privacy](PRIVACY.md)
-
-MIT. Not affiliated with Obsidian, Google or Anthropic.
