@@ -34,7 +34,7 @@ VaultThoughts/
   Wave game.md                        thread page: one thing followed across thoughts
 ```
 
-**Topics.** List the subfolders first (`parentId = '<folder id>' and mimeType = 'application/vnd.google-apps.folder'`, `pageSize` 100); they are the existing topics. While the answer holds a `nextPageToken`, keep reading: a partial list leads to duplicate topics. Reuse the one that fits. Create a new topic only when none fits: one or two broad words ("music", not "idea for track 3"). Unclear: use a topic that means "misc" in the user's language. Do not ask which topic to use. Check that a folder is absent before creating it, because Drive allows two folders with one name.
+**Topics.** List the subfolders first (`parentId = '<folder id>' and mimeType = 'application/vnd.google-apps.folder'`, `pageSize` 100); they are the existing topics. While the answer says there are more pages, keep reading: a partial list leads to duplicate topics. Reuse the one that fits. Create a new topic only when none fits: one or two broad words ("music", not "idea for track 3"). Unclear: use a topic that means "misc" in the user's language. Do not ask which topic to use. Check that a folder is absent before creating it, because Drive allows two folders with one name.
 
 **Thought.** One file per thought; several thoughts in one message become several files.
 

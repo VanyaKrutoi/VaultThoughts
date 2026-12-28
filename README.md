@@ -41,17 +41,9 @@ Already have a pile of notes? Say "connect my thoughts" and it will go through t
 
 The picture is a sample: topics are white, threads are yellow. In your own graph view, put `path:VaultThoughts` in the filter to see only these notes, and add a group `tag:#thread` to colour the threads.
 
-## Install
+## Where to get it
 
-Download [vault-thoughts.zip](https://github.com/VanyaKrutoi/VaultThoughts/releases/latest/download/vault-thoughts.zip) and upload it in Claude: Plugins, then Add. In Claude Code:
-
-```
-/plugin install vault-thoughts --marketplace VanyaKrutoi/VaultThoughts
-```
-
-Connect Google Drive in Claude, then say "set up VaultThoughts". It will walk you through the rest.
-
-You need Windows or macOS, a Google account and Google Drive for desktop. No Obsidian plugins.
+See [First steps](docs/first-steps.md).
 
 ## How it gets there
 
